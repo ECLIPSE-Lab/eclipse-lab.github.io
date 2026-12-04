@@ -50,7 +50,7 @@ def test_optional_card_copy_is_compact():
     paths = [
         "people/pi/00_pelz_philipp.qmd",
         "people/postdocs/02_shengbo_you.qmd",
-        "people/phd/06_williams.qmd",
+        "people/phd/05_sihan_shao.qmd",
         "people/honorary/07_yan_mei.qmd",
     ]
     for path in paths:
@@ -62,7 +62,7 @@ def test_optional_card_copy_is_compact():
 
 def test_active_members_use_people_cards(people_page):
     cards = people_page.select(".people-card")
-    assert len(cards) == 13
+    assert len(cards) == 12
     for card in cards:
         trigger = card.select_one(".people-card__trigger")
         panel = card.select_one(".people-card__panel")
