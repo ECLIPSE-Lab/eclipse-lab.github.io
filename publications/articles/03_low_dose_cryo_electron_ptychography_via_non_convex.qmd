@@ -23,21 +23,21 @@ categories:
   - "biological macromolecules"
   # --- end keyword categories ---
 # --- citation metrics (auto-managed; do not edit) ---
-cited_by_count: 84
-fwci: 2.65
-citation_percentile: 92.0
+cited_by_count: 103
+fwci: 2.54
+citation_percentile: 92.1
 is_top_10_percent: true
 is_oa: true
 oa_status: gold
 counts_by_year:
-  - [2019, 9]
-  - [2020, 7]
+  - [2019, 11]
+  - [2020, 8]
   - [2021, 7]
-  - [2022, 10]
-  - [2023, 20]
-  - [2024, 11]
-  - [2025, 10]
-  - [2026, 4]
+  - [2022, 9]
+  - [2023, 24]
+  - [2024, 12]
+  - [2025, 14]
+  - [2026, 9]
 keywords:
   - "electron ptychography"
   - "low-dose imaging"
@@ -45,7 +45,7 @@ keywords:
   - "cryo-electron microscopy"
   - "single-particle reconstruction"
   - "biological macromolecules"
-metrics_updated: "2026-11-09T12:54:34Z"
+metrics_updated: "2026-12-07T15:25:07Z"
 # --- end citation metrics ---
 ---
 ## Citation (APA 7)

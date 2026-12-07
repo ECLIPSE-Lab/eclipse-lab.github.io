@@ -14,14 +14,16 @@ categories:
   - imaging
   # --- begin keyword categories (auto-managed) ---
   - "phase contrast imaging"
+  - "electron microscopy"
+  - "scattering matrix"
+  - "phase retrieval"
   - "depth sectioning"
   - "thick samples"
-  - "heterogeneous samples"
   # --- end keyword categories ---
 # --- citation metrics (auto-managed; do not edit) ---
 cited_by_count: 1
-fwci: 0.10
-citation_percentile: 40.4
+fwci: 0.08
+citation_percentile: 29.1
 is_oa: true
 oa_status: bronze
 counts_by_year:
@@ -35,10 +37,12 @@ counts_by_year:
   - [2021, 1]
 keywords:
   - "phase contrast imaging"
+  - "electron microscopy"
+  - "scattering matrix"
+  - "phase retrieval"
   - "depth sectioning"
   - "thick samples"
-  - "heterogeneous samples"
-metrics_updated: "2026-11-09T12:54:34Z"
+metrics_updated: "2026-12-07T15:25:07Z"
 # --- end citation metrics ---
 ---
 ## Citation (APA 7)

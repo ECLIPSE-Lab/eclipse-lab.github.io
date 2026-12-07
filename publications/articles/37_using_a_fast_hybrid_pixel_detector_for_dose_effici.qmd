@@ -24,9 +24,9 @@ categories:
   - "beam-sensitive materials"
   # --- end keyword categories ---
 # --- citation metrics (auto-managed; do not edit) ---
-cited_by_count: 13
-fwci: 1.37
-citation_percentile: 84.8
+cited_by_count: 16
+fwci: 1.22
+citation_percentile: 82.4
 is_oa: true
 oa_status: gold
 counts_by_year:
@@ -35,9 +35,9 @@ counts_by_year:
   - [2021, 0]
   - [2022, 0]
   - [2023, 0]
-  - [2024, 6]
-  - [2025, 4]
-  - [2026, 3]
+  - [2024, 7]
+  - [2025, 5]
+  - [2026, 4]
 keywords:
   - "hybrid pixel detectors"
   - "4D-STEM"
@@ -45,7 +45,7 @@ keywords:
   - "nanocrystals"
   - "π-π stacking"
   - "beam-sensitive materials"
-metrics_updated: "2026-11-09T12:54:34Z"
+metrics_updated: "2026-12-07T15:25:07Z"
 # --- end citation metrics ---
 ---
 ## Citation (APA 7)

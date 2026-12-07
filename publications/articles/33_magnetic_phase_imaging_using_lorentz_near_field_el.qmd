@@ -3,7 +3,7 @@ title: "Magnetic Phase Imaging using Lorentz Near-field Electron Ptychography"
 type: "article"
 author: "S. You, P. Lu, A. Kovács, T. Schachinger, F. Allars, R. E. Dunin‐Borkowski, A. Maiden"
 year: "2023"
-publication: "arXiv (Cornell University)"
+publication: "arXiv"
 preprint: ""
 doi: "10.48550/arxiv.2308.10870"
 materials: ""
@@ -17,14 +17,14 @@ categories:
 cited_by_count: 0
 is_oa: true
 oa_status: green
-metrics_updated: "2026-11-09T12:54:34Z"
+metrics_updated: "2026-12-07T15:25:07Z"
 # --- end citation metrics ---
 ---
 ## Citation (APA 7)
 
 > Magnetic Phase Imaging using Lorentz Near-field Electron Ptychography
 S. You, P. Lu, A. Kovács, T. Schachinger, F. Allars, R. E. Dunin‐Borkowski, A. Maiden
-arXiv (Cornell University)
+arXiv
 
 
 ## Abstract

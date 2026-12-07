@@ -1,0 +1,48 @@
+---
+title: "Automated Tomographic 4D-STEM Data Acquisition Workflow Connected with Ptychographic High-Resolution 3D Reconstruction"
+type: "article"
+author: "S. You, B. Zhu, X. Ye, P. Pelz"
+year: "2025"
+publication: "Microscopy and Microanalysis 31"
+preprint: ""
+doi: "10.1093/mam/ozaf048.070"
+materials: ""
+code_url: ""
+project_page_url: ""
+toc: false
+categories:
+  - ptychography
+  - electron microscopy
+  - tomography
+  # --- begin keyword categories (auto-managed) ---
+  - "4d-stem"
+  - "3d reconstruction"
+  - "high-resolution tomography"
+  - "electron diffraction"
+  # --- end keyword categories ---
+# --- citation metrics (auto-managed; do not edit) ---
+cited_by_count: 0
+fwci: 0.00
+citation_percentile: 0.0
+oa_status: closed
+keywords:
+  - "4D-STEM"
+  - "ptychography"
+  - "3D reconstruction"
+  - "high-resolution tomography"
+  - "electron diffraction"
+metrics_updated: "2026-12-07T15:25:07Z"
+# --- end citation metrics ---
+---
+## Citation (APA 7)
+
+> Automated Tomographic 4D-STEM Data Acquisition Workflow Connected with Ptychographic High-Resolution 3D Reconstruction
+S. You, B. Zhu, X. Ye, P. Pelz
+Microscopy and Microanalysis 31
+
+
+## Abstract
+
+[Abstract will be added manually]
+
+

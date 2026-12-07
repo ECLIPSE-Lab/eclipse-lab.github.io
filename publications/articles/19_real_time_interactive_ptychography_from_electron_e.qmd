@@ -13,13 +13,16 @@ toc: false
 categories:
   - ptychography
   # --- begin keyword categories (auto-managed) ---
-  - "real-time imaging"
-  - "electron diffraction"
+  - "direct electron detectors"
+  - "4d-stem"
+  - "phase contrast imaging"
+  - "hardware accelerators"
+  - "scanning transmission electron microscopy"
   # --- end keyword categories ---
 # --- citation metrics (auto-managed; do not edit) ---
-cited_by_count: 7
-fwci: 0.84
-citation_percentile: 72.4
+cited_by_count: 13
+fwci: 1.16
+citation_percentile: 77.9
 is_oa: true
 oa_status: bronze
 counts_by_year:
@@ -27,15 +30,18 @@ counts_by_year:
   - [2018, 0]
   - [2019, 0]
   - [2020, 0]
-  - [2021, 1]
-  - [2022, 3]
-  - [2023, 2]
+  - [2021, 3]
+  - [2022, 5]
+  - [2023, 4]
   - [2024, 1]
 keywords:
   - "ptychography"
-  - "real-time imaging"
-  - "electron diffraction"
-metrics_updated: "2026-11-09T12:54:34Z"
+  - "direct electron detectors"
+  - "4D-STEM"
+  - "phase contrast imaging"
+  - "hardware accelerators"
+  - "scanning transmission electron microscopy"
+metrics_updated: "2026-12-07T15:25:07Z"
 # --- end citation metrics ---
 ---
 ## Citation (APA 7)

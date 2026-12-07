@@ -22,20 +22,20 @@ categories:
   - "coherent diffraction imaging"
   # --- end keyword categories ---
 # --- citation metrics (auto-managed; do not edit) ---
-cited_by_count: 3
-fwci: 0.40
-citation_percentile: 57.1
+cited_by_count: 5
+fwci: 0.43
+citation_percentile: 52.4
 is_oa: true
 oa_status: bronze
 counts_by_year:
-  - [2017, 0]
-  - [2018, 0]
   - [2019, 0]
   - [2020, 0]
   - [2021, 0]
   - [2022, 0]
-  - [2023, 2]
+  - [2023, 3]
   - [2024, 1]
+  - [2025, 0]
+  - [2026, 1]
 keywords:
   - "electron ptychography"
   - "structured illumination"
@@ -43,7 +43,7 @@ keywords:
   - "phase retrieval"
   - "electron microscopy"
   - "coherent diffraction imaging"
-metrics_updated: "2026-11-09T12:54:34Z"
+metrics_updated: "2026-12-07T15:25:07Z"
 # --- end citation metrics ---
 ---
 ## Citation (APA 7)

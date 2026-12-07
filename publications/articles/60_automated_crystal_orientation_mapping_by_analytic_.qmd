@@ -1,0 +1,42 @@
+---
+title: "Automated crystal orientation mapping by analytic azimuthal-harmonic correlation of sparse Bragg peak lists"
+type: "article"
+author: "S. You, J. Metz, J. Boehmer, M. Wu, J. Will, J. Vollhüter, S. Neumeier, P. Liao, J. Bachmann, E. Spiecker, P. Pelz"
+year: "2026"
+publication: "arXiv"
+preprint: ""
+doi: "10.48550/arxiv.2612.06060"
+materials: ""
+code_url: ""
+project_page_url: ""
+toc: false
+categories:
+  - materials science
+  # --- begin keyword categories (auto-managed) ---
+  - "crystal orientation mapping"
+  - "4d-stem"
+  - "tungsten disulfide"
+  # --- end keyword categories ---
+# --- citation metrics (auto-managed; do not edit) ---
+cited_by_count: 0
+is_oa: true
+oa_status: green
+keywords:
+  - "crystal orientation mapping"
+  - "4D-STEM"
+  - "tungsten disulfide"
+metrics_updated: "2026-12-07T15:25:07Z"
+# --- end citation metrics ---
+---
+## Citation (APA 7)
+
+> Automated crystal orientation mapping by analytic azimuthal-harmonic correlation of sparse Bragg peak lists
+S. You, J. Metz, J. Boehmer, M. Wu, J. Will, J. Vollhüter, S. Neumeier, P. Liao, J. Bachmann, E. Spiecker, P. Pelz
+arXiv
+
+
+## Abstract
+
+[Abstract will be added manually]
+
+

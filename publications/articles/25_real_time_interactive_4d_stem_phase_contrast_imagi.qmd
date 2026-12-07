@@ -23,21 +23,20 @@ categories:
   - "diffraction patterns"
   # --- end keyword categories ---
 # --- citation metrics (auto-managed; do not edit) ---
-cited_by_count: 29
-fwci: 2.41
-citation_percentile: 90.5
-is_top_10_percent: true
+cited_by_count: 35
+fwci: 2.06
+citation_percentile: 89.1
 is_oa: true
 oa_status: green
 counts_by_year:
   - [2019, 0]
   - [2020, 0]
   - [2021, 0]
-  - [2022, 5]
-  - [2023, 11]
+  - [2022, 6]
+  - [2023, 13]
   - [2024, 4]
   - [2025, 4]
-  - [2026, 5]
+  - [2026, 8]
 keywords:
   - "4D-STEM"
   - "phase contrast imaging"
@@ -45,7 +44,7 @@ keywords:
   - "scanning transmission electron microscopy"
   - "windowing"
   - "diffraction patterns"
-metrics_updated: "2026-11-09T12:54:34Z"
+metrics_updated: "2026-12-07T15:25:07Z"
 # --- end citation metrics ---
 ---
 ## Citation (APA 7)
