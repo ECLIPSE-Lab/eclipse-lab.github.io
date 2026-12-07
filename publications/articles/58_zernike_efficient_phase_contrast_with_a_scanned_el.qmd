@@ -1,0 +1,48 @@
+---
+title: "Zernike-efficient phase contrast with a scanned electron probe"
+type: "article"
+author: "P. Pelz"
+year: "2026"
+publication: "arXiv"
+preprint: ""
+doi: "10.48550/arxiv.2611.22341"
+materials: ""
+code_url: ""
+project_page_url: ""
+toc: false
+categories:
+  - research
+  # --- begin keyword categories (auto-managed) ---
+  - "zernike phase contrast"
+  - "weak phase objects"
+  - "apex"
+  - "myoglobin"
+  - "ptychography"
+  - "4d-stem"
+  # --- end keyword categories ---
+# --- citation metrics (auto-managed; do not edit) ---
+cited_by_count: 0
+is_oa: true
+oa_status: green
+keywords:
+  - "Zernike phase contrast"
+  - "weak phase objects"
+  - "APEX"
+  - "myoglobin"
+  - "ptychography"
+  - "4D-STEM"
+metrics_updated: "2026-12-07T15:25:07Z"
+# --- end citation metrics ---
+---
+## Citation (APA 7)
+
+> Zernike-efficient phase contrast with a scanned electron probe
+P. Pelz
+arXiv
+
+
+## Abstract
+
+[Abstract will be added manually]
+
+

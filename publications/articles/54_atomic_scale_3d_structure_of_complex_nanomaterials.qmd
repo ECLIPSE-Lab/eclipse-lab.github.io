@@ -1,0 +1,53 @@
+---
+title: "Atomic-Scale 3D Structure of Complex Nanomaterials via Electron Ptychography"
+type: "article"
+author: "P. Pelz"
+year: "2025"
+publication: "Proceedings of the MATSUS Spring 2026 Conference"
+preprint: ""
+doi: "10.29363/nanoge.matsusspring.2026.111"
+materials: ""
+code_url: ""
+project_page_url: ""
+toc: false
+categories:
+  - ptychography
+  - atomic resolution
+  - nanoparticles
+  - materials science
+  - conference paper
+  # --- begin keyword categories (auto-managed) ---
+  - "electron ptychography"
+  - "3d electron microscopy"
+  - "nanomaterials"
+  - "double-walled carbon nanotubes"
+  - "polytypes"
+  - "missing wedge"
+  # --- end keyword categories ---
+# --- citation metrics (auto-managed; do not edit) ---
+cited_by_count: 0
+fwci: 0.00
+citation_percentile: 0.0
+oa_status: closed
+keywords:
+  - "electron ptychography"
+  - "3D electron microscopy"
+  - "nanomaterials"
+  - "double-walled carbon nanotubes"
+  - "polytypes"
+  - "missing wedge"
+metrics_updated: "2026-12-07T15:25:07Z"
+# --- end citation metrics ---
+---
+## Citation (APA 7)
+
+> Atomic-Scale 3D Structure of Complex Nanomaterials via Electron Ptychography
+P. Pelz
+Proceedings of the MATSUS Spring 2026 Conference
+
+
+## Abstract
+
+[Abstract will be added manually]
+
+

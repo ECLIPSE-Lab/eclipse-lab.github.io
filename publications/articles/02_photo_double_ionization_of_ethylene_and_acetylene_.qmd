@@ -21,10 +21,9 @@ categories:
   - "propensity rules"
   # --- end keyword categories ---
 # --- citation metrics (auto-managed; do not edit) ---
-cited_by_count: 50
-fwci: 2.61
-citation_percentile: 90.4
-is_top_10_percent: true
+cited_by_count: 52
+fwci: 2.41
+citation_percentile: 89.2
 is_oa: true
 oa_status: bronze
 counts_by_year:
@@ -43,7 +42,7 @@ keywords:
   - "ionization threshold"
   - "conical intersections"
   - "propensity rules"
-metrics_updated: "2026-11-09T12:54:34Z"
+metrics_updated: "2026-12-07T15:25:07Z"
 # --- end citation metrics ---
 ---
 ## Citation (APA 7)

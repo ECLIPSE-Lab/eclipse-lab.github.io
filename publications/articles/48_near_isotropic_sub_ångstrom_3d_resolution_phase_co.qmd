@@ -19,13 +19,14 @@ categories:
   # --- begin keyword categories (auto-managed) ---
   - "phase contrast imaging"
   - "4d-stem"
+  - "end-to-end reconstruction"
   - "core-shell nanoparticles"
   - "sub-angstrom resolution"
   # --- end keyword categories ---
 # --- citation metrics (auto-managed; do not edit) ---
-cited_by_count: 13
-fwci: 2.12
-citation_percentile: 89.0
+cited_by_count: 17
+fwci: 2.17
+citation_percentile: 88.5
 is_oa: true
 oa_status: hybrid
 counts_by_year:
@@ -35,14 +36,15 @@ counts_by_year:
   - [2022, 0]
   - [2023, 0]
   - [2024, 2]
-  - [2025, 8]
-  - [2026, 3]
+  - [2025, 9]
+  - [2026, 6]
 keywords:
   - "phase contrast imaging"
   - "4D-STEM"
+  - "end-to-end reconstruction"
   - "core-shell nanoparticles"
   - "sub-angstrom resolution"
-metrics_updated: "2026-11-09T12:54:34Z"
+metrics_updated: "2026-12-07T15:25:07Z"
 # --- end citation metrics ---
 ---
 ## Citation (APA 7)

@@ -21,14 +21,14 @@ categories:
   - "cryo-electron microscopy"
   # --- end keyword categories ---
 # --- citation metrics (auto-managed; do not edit) ---
-cited_by_count: 5
-fwci: 0.38
-citation_percentile: 61.3
+cited_by_count: 7
+fwci: 0.49
+citation_percentile: 60.7
 is_oa: true
 oa_status: bronze
 counts_by_year:
-  - [2019, 0]
-  - [2020, 1]
+  - [2019, 1]
+  - [2020, 2]
   - [2021, 2]
   - [2022, 0]
   - [2023, 0]
@@ -41,7 +41,7 @@ keywords:
   - "biological macromolecules"
   - "phase retrieval"
   - "cryo-electron microscopy"
-metrics_updated: "2026-11-09T12:54:34Z"
+metrics_updated: "2026-12-07T15:25:07Z"
 # --- end citation metrics ---
 ---
 ## Citation (APA 7)

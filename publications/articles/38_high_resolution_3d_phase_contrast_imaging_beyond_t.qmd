@@ -3,7 +3,7 @@ title: "High-resolution 3D phase-contrast imaging beyond the depth of field limi
 type: "article"
 author: "A. V. Romanov, M. G. Cho, M. C. Scott, C. Ophus, P. Pelz"
 year: "2023"
-publication: "arXiv (Cornell University)"
+publication: "arXiv"
 preprint: ""
 doi: "10.48550/arxiv.2311.02580"
 materials: ""
@@ -23,7 +23,7 @@ categories:
   - "single-atom resolution"
   # --- end keyword categories ---
 # --- citation metrics (auto-managed; do not edit) ---
-cited_by_count: 1
+cited_by_count: 2
 is_oa: true
 oa_status: green
 counts_by_year:
@@ -34,7 +34,7 @@ counts_by_year:
   - [2022, 0]
   - [2023, 0]
   - [2024, 0]
-  - [2025, 1]
+  - [2025, 2]
 keywords:
   - "electron ptychography"
   - "phase contrast imaging"
@@ -42,14 +42,14 @@ keywords:
   - "4D-STEM"
   - "tilt series reconstruction"
   - "single-atom resolution"
-metrics_updated: "2026-11-09T12:54:34Z"
+metrics_updated: "2026-12-07T15:25:07Z"
 # --- end citation metrics ---
 ---
 ## Citation (APA 7)
 
 > High-resolution 3D phase-contrast imaging beyond the depth of field limit via ptychographic multi-slice electron tomography
 A. V. Romanov, M. G. Cho, M. C. Scott, C. Ophus, P. Pelz
-arXiv (Cornell University)
+arXiv
 
 
 ## Abstract

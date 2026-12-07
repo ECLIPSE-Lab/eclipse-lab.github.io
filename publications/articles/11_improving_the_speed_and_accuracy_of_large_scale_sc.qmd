@@ -18,14 +18,15 @@ categories:
   # --- begin keyword categories (auto-managed) ---
   - "scanning transmission electron microscopy"
   - "electron scattering simulation"
-  - "simulation accuracy"
   - "large-scale simulation"
+  - "computational speed"
+  - "simulation accuracy"
   - "electron diffraction"
   # --- end keyword categories ---
 # --- citation metrics (auto-managed; do not edit) ---
 cited_by_count: 1
-fwci: 0.10
-citation_percentile: 41.5
+fwci: 0.08
+citation_percentile: 29.1
 is_oa: true
 oa_status: bronze
 counts_by_year:
@@ -40,10 +41,11 @@ counts_by_year:
 keywords:
   - "scanning transmission electron microscopy"
   - "electron scattering simulation"
-  - "simulation accuracy"
   - "large-scale simulation"
+  - "computational speed"
+  - "simulation accuracy"
   - "electron diffraction"
-metrics_updated: "2026-11-09T12:54:34Z"
+metrics_updated: "2026-12-07T15:25:07Z"
 # --- end citation metrics ---
 ---
 ## Citation (APA 7)

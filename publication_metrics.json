@@ -1,13 +1,13 @@
 {
-  "count": 56,
-  "generated_at": "2026-11-09T12:54:34Z",
+  "count": 60,
+  "generated_at": "2026-12-07T15:25:07Z",
   "metrics": {
     "10.1002/advs.76620": {
-      "citation_percentile": 95.485327,
-      "cited_by_count": 3,
+      "citation_percentile": 94.625407,
+      "cited_by_count": 5,
       "counts_by_year": [
         {
-          "cited_by_count": 3,
+          "cited_by_count": 5,
           "year": 2026
         }
       ],
@@ -42,10 +42,10 @@
         ],
         [
           2026,
-          3
+          5
         ]
       ],
-      "fwci": 4.5307,
+      "fwci": 4.8196,
       "is_oa": true,
       "is_top_10_percent": true,
       "is_top_1_percent": false,
@@ -56,40 +56,36 @@
         "Wiener filter",
         "dose efficiency"
       ],
-      "metrics_updated": "2026-11-09T12:54:34Z",
+      "metrics_updated": "2026-12-07T15:25:07Z",
       "oa_status": "gold"
     },
     "10.1016/j.micron.2021.103141": {
-      "citation_percentile": 98.638204,
-      "cited_by_count": 98,
+      "citation_percentile": 97.90925299999999,
+      "cited_by_count": 109,
       "counts_by_year": [
         {
-          "cited_by_count": 12,
+          "cited_by_count": 21,
           "year": 2026
         },
         {
-          "cited_by_count": 19,
+          "cited_by_count": 21,
           "year": 2025
         },
         {
-          "cited_by_count": 18,
+          "cited_by_count": 16,
           "year": 2024
         },
         {
-          "cited_by_count": 19,
+          "cited_by_count": 23,
           "year": 2023
         },
         {
-          "cited_by_count": 25,
+          "cited_by_count": 24,
           "year": 2022
         },
         {
           "cited_by_count": 4,
           "year": 2021
-        },
-        {
-          "cited_by_count": 1,
-          "year": 2020
         }
       ],
       "counts_by_year_compact": [
@@ -99,7 +95,7 @@
         ],
         [
           2020,
-          1
+          0
         ],
         [
           2021,
@@ -107,26 +103,26 @@
         ],
         [
           2022,
-          25
+          24
         ],
         [
           2023,
-          19
+          23
         ],
         [
           2024,
-          18
+          16
         ],
         [
           2025,
-          19
+          21
         ],
         [
           2026,
-          12
+          21
         ]
       ],
-      "fwci": 7.9438,
+      "fwci": 5.9947,
       "is_oa": true,
       "is_top_10_percent": true,
       "is_top_1_percent": false,
@@ -138,12 +134,12 @@
         "aberration-corrected STEM",
         "atomic resolution imaging"
       ],
-      "metrics_updated": "2026-11-09T12:54:34Z",
+      "metrics_updated": "2026-12-07T15:25:07Z",
       "oa_status": "hybrid"
     },
     "10.1017/s1431927619000783": {
-      "citation_percentile": 75.11391499999999,
-      "cited_by_count": 14,
+      "citation_percentile": 67.808799,
+      "cited_by_count": 16,
       "counts_by_year": [
         {
           "cited_by_count": 2,
@@ -158,7 +154,7 @@
           "year": 2024
         },
         {
-          "cited_by_count": 1,
+          "cited_by_count": 3,
           "year": 2023
         },
         {
@@ -193,7 +189,7 @@
         ],
         [
           2023,
-          1
+          3
         ],
         [
           2024,
@@ -208,7 +204,7 @@
           2
         ]
       ],
-      "fwci": 0.8827,
+      "fwci": 0.6898,
       "is_oa": true,
       "is_top_10_percent": false,
       "is_top_1_percent": false,
@@ -218,15 +214,15 @@
         "phase contrast imaging",
         "electron diffraction"
       ],
-      "metrics_updated": "2026-11-09T12:54:34Z",
+      "metrics_updated": "2026-12-07T15:25:07Z",
       "oa_status": "bronze"
     },
     "10.1017/s1431927619001028": {
-      "citation_percentile": 63.805392000000005,
-      "cited_by_count": 6,
+      "citation_percentile": 49.576988,
+      "cited_by_count": 8,
       "counts_by_year": [
         {
-          "cited_by_count": 3,
+          "cited_by_count": 5,
           "year": 2023
         },
         {
@@ -265,25 +261,27 @@
         ],
         [
           2023,
-          3
+          5
         ]
       ],
-      "fwci": 0.6234,
+      "fwci": 0.2956,
       "is_oa": true,
       "is_top_10_percent": false,
       "is_top_1_percent": false,
       "keywords": [
         "ptychography",
         "structured illumination",
-        "phase retrieval",
-        "coherent diffraction imaging"
+        "electron diffraction",
+        "regularization",
+        "backpropagation",
+        "diffuser"
       ],
-      "metrics_updated": "2026-11-09T12:54:34Z",
+      "metrics_updated": "2026-12-07T15:25:07Z",
       "oa_status": "bronze"
     },
     "10.1017/s1431927619001090": {
-      "citation_percentile": 61.268840000000004,
-      "cited_by_count": 5,
+      "citation_percentile": 60.7022,
+      "cited_by_count": 7,
       "counts_by_year": [
         {
           "cited_by_count": 2,
@@ -294,18 +292,22 @@
           "year": 2021
         },
         {
-          "cited_by_count": 1,
+          "cited_by_count": 2,
           "year": 2020
+        },
+        {
+          "cited_by_count": 1,
+          "year": 2019
         }
       ],
       "counts_by_year_compact": [
         [
           2019,
-          0
+          1
         ],
         [
           2020,
-          1
+          2
         ],
         [
           2021,
@@ -332,7 +334,7 @@
           2
         ]
       ],
-      "fwci": 0.3783,
+      "fwci": 0.4927,
       "is_oa": true,
       "is_top_10_percent": false,
       "is_top_1_percent": false,
@@ -343,14 +345,52 @@
         "phase retrieval",
         "cryo-electron microscopy"
       ],
-      "metrics_updated": "2026-11-09T12:54:34Z",
+      "metrics_updated": "2026-12-07T15:25:07Z",
       "oa_status": "bronze"
     },
     "10.1017/s1431927619002708": {
-      "citation_percentile": 9.288468,
-      "cited_by_count": 0,
-      "counts_by_year": [],
-      "counts_by_year_compact": [],
+      "citation_percentile": 0.0,
+      "cited_by_count": 1,
+      "counts_by_year": [
+        {
+          "cited_by_count": 1,
+          "year": 2025
+        }
+      ],
+      "counts_by_year_compact": [
+        [
+          2018,
+          0
+        ],
+        [
+          2019,
+          0
+        ],
+        [
+          2020,
+          0
+        ],
+        [
+          2021,
+          0
+        ],
+        [
+          2022,
+          0
+        ],
+        [
+          2023,
+          0
+        ],
+        [
+          2024,
+          0
+        ],
+        [
+          2025,
+          1
+        ]
+      ],
       "fwci": 0.0,
       "is_oa": true,
       "is_top_10_percent": false,
@@ -361,11 +401,11 @@
         "high-resolution TEM",
         "3D imaging"
       ],
-      "metrics_updated": "2026-11-09T12:54:34Z",
+      "metrics_updated": "2026-12-07T15:25:07Z",
       "oa_status": "bronze"
     },
     "10.1017/s1431927619009759": {
-      "citation_percentile": 45.671223,
+      "citation_percentile": 31.514382,
       "cited_by_count": 1,
       "counts_by_year": [
         {
@@ -407,20 +447,20 @@
           1
         ]
       ],
-      "fwci": 0.1261,
+      "fwci": 0.0985,
       "is_oa": true,
       "is_top_10_percent": false,
       "is_top_1_percent": false,
       "keywords": [
-        "chiral nanostructures",
+        "chiral structures",
         "strain release",
         "electron tomography"
       ],
-      "metrics_updated": "2026-11-09T12:54:34Z",
+      "metrics_updated": "2026-12-07T15:25:07Z",
       "oa_status": "bronze"
     },
     "10.1017/s1431927620014725": {
-      "citation_percentile": 41.453831,
+      "citation_percentile": 29.130053,
       "cited_by_count": 1,
       "counts_by_year": [
         {
@@ -462,22 +502,23 @@
           1
         ]
       ],
-      "fwci": 0.0952,
+      "fwci": 0.0821,
       "is_oa": true,
       "is_top_10_percent": false,
       "is_top_1_percent": false,
       "keywords": [
         "scanning transmission electron microscopy",
         "electron scattering simulation",
-        "simulation accuracy",
         "large-scale simulation",
+        "computational speed",
+        "simulation accuracy",
         "electron diffraction"
       ],
-      "metrics_updated": "2026-11-09T12:54:34Z",
+      "metrics_updated": "2026-12-07T15:25:07Z",
       "oa_status": "bronze"
     },
     "10.1017/s1431927620014749": {
-      "citation_percentile": 40.392927,
+      "citation_percentile": 29.130053,
       "cited_by_count": 1,
       "counts_by_year": [
         {
@@ -519,21 +560,23 @@
           1
         ]
       ],
-      "fwci": 0.0952,
+      "fwci": 0.0821,
       "is_oa": true,
       "is_top_10_percent": false,
       "is_top_1_percent": false,
       "keywords": [
         "phase contrast imaging",
+        "electron microscopy",
+        "scattering matrix",
+        "phase retrieval",
         "depth sectioning",
-        "thick samples",
-        "heterogeneous samples"
+        "thick samples"
       ],
-      "metrics_updated": "2026-11-09T12:54:34Z",
+      "metrics_updated": "2026-12-07T15:25:07Z",
       "oa_status": "bronze"
     },
     "10.1017/s1431927620019625": {
-      "citation_percentile": 7.347741000000001,
+      "citation_percentile": 0.0,
       "cited_by_count": 0,
       "counts_by_year": [],
       "counts_by_year_compact": [],
@@ -547,35 +590,35 @@
         "aberration correction",
         "electron tomography"
       ],
-      "metrics_updated": "2026-11-09T12:54:34Z",
+      "metrics_updated": "2026-12-07T15:25:07Z",
       "oa_status": "bronze"
     },
     "10.1017/s1431927620019753": {
-      "citation_percentile": 94.263261,
-      "cited_by_count": 37,
+      "citation_percentile": 94.06854100000001,
+      "cited_by_count": 45,
       "counts_by_year": [
         {
           "cited_by_count": 2,
           "year": 2026
         },
         {
-          "cited_by_count": 2,
+          "cited_by_count": 4,
           "year": 2025
         },
         {
-          "cited_by_count": 3,
+          "cited_by_count": 5,
           "year": 2024
         },
         {
-          "cited_by_count": 6,
+          "cited_by_count": 8,
           "year": 2023
         },
         {
-          "cited_by_count": 13,
+          "cited_by_count": 14,
           "year": 2022
         },
         {
-          "cited_by_count": 11,
+          "cited_by_count": 12,
           "year": 2021
         }
       ],
@@ -590,30 +633,30 @@
         ],
         [
           2021,
-          11
+          12
         ],
         [
           2022,
-          13
+          14
         ],
         [
           2023,
-          6
+          8
         ],
         [
           2024,
-          3
+          5
         ],
         [
           2025,
-          2
+          4
         ],
         [
           2026,
           2
         ]
       ],
-      "fwci": 2.8548,
+      "fwci": 2.791,
       "is_oa": true,
       "is_top_10_percent": true,
       "is_top_1_percent": false,
@@ -621,40 +664,44 @@
         "4D-STEM",
         "electron diffraction"
       ],
-      "metrics_updated": "2026-11-09T12:54:34Z",
+      "metrics_updated": "2026-12-07T15:25:07Z",
       "oa_status": "bronze"
     },
     "10.1017/s1431927621000477": {
-      "citation_percentile": 99.70555800000001,
-      "cited_by_count": 406,
+      "citation_percentile": 99.599644,
+      "cited_by_count": 491,
       "counts_by_year": [
         {
-          "cited_by_count": 97,
+          "cited_by_count": 139,
           "year": 2026
         },
         {
-          "cited_by_count": 91,
+          "cited_by_count": 109,
           "year": 2025
         },
         {
-          "cited_by_count": 84,
+          "cited_by_count": 93,
           "year": 2024
         },
         {
-          "cited_by_count": 60,
+          "cited_by_count": 73,
           "year": 2023
         },
         {
-          "cited_by_count": 38,
+          "cited_by_count": 40,
           "year": 2022
         },
         {
-          "cited_by_count": 29,
+          "cited_by_count": 31,
           "year": 2021
         },
         {
-          "cited_by_count": 7,
+          "cited_by_count": 5,
           "year": 2020
+        },
+        {
+          "cited_by_count": 1,
+          "year": 2014
         }
       ],
       "counts_by_year_compact": [
@@ -664,34 +711,34 @@
         ],
         [
           2020,
-          7
+          5
         ],
         [
           2021,
-          29
+          31
         ],
         [
           2022,
-          38
+          40
         ],
         [
           2023,
-          60
+          73
         ],
         [
           2024,
-          84
+          93
         ],
         [
           2025,
-          91
+          109
         ],
         [
           2026,
-          97
+          139
         ]
       ],
-      "fwci": 25.3962,
+      "fwci": 21.2052,
       "is_oa": true,
       "is_top_10_percent": true,
       "is_top_1_percent": true,
@@ -701,15 +748,15 @@
         "HDF5",
         "open source software"
       ],
-      "metrics_updated": "2026-11-09T12:54:34Z",
+      "metrics_updated": "2026-12-07T15:25:07Z",
       "oa_status": "hybrid"
     },
     "10.1017/s1431927621000490": {
-      "citation_percentile": 73.021715,
-      "cited_by_count": 10,
+      "citation_percentile": 72.153025,
+      "cited_by_count": 14,
       "counts_by_year": [
         {
-          "cited_by_count": 1,
+          "cited_by_count": 2,
           "year": 2026
         },
         {
@@ -717,11 +764,11 @@
           "year": 2025
         },
         {
-          "cited_by_count": 2,
+          "cited_by_count": 3,
           "year": 2024
         },
         {
-          "cited_by_count": 3,
+          "cited_by_count": 5,
           "year": 2023
         },
         {
@@ -752,11 +799,11 @@
         ],
         [
           2023,
-          3
+          5
         ],
         [
           2024,
-          2
+          3
         ],
         [
           2025,
@@ -764,10 +811,10 @@
         ],
         [
           2026,
-          1
+          2
         ]
       ],
-      "fwci": 0.8425,
+      "fwci": 0.8947,
       "is_oa": true,
       "is_top_10_percent": false,
       "is_top_1_percent": false,
@@ -778,11 +825,11 @@
         "shot noise",
         "atomic resolution structure determination"
       ],
-      "metrics_updated": "2026-11-09T12:54:34Z",
+      "metrics_updated": "2026-12-07T15:25:07Z",
       "oa_status": "green"
     },
     "10.1017/s1431927621000635": {
-      "citation_percentile": 10.047847,
+      "citation_percentile": 0.0,
       "cited_by_count": 0,
       "counts_by_year": [],
       "counts_by_year_compact": [],
@@ -795,27 +842,27 @@
         "materials science applications",
         "electron diffraction"
       ],
-      "metrics_updated": "2026-11-09T12:54:34Z",
+      "metrics_updated": "2026-12-07T15:25:07Z",
       "oa_status": "bronze"
     },
     "10.1017/s1431927621001288": {
-      "citation_percentile": 72.35922000000001,
-      "cited_by_count": 7,
+      "citation_percentile": 77.935943,
+      "cited_by_count": 13,
       "counts_by_year": [
         {
           "cited_by_count": 1,
           "year": 2024
         },
         {
-          "cited_by_count": 2,
+          "cited_by_count": 4,
           "year": 2023
         },
         {
-          "cited_by_count": 3,
+          "cited_by_count": 5,
           "year": 2022
         },
         {
-          "cited_by_count": 1,
+          "cited_by_count": 3,
           "year": 2021
         }
       ],
@@ -838,38 +885,79 @@
         ],
         [
           2021,
-          1
-        ],
-        [
-          2022,
           3
         ],
         [
+          2022,
+          5
+        ],
+        [
           2023,
-          2
+          4
         ],
         [
           2024,
           1
         ]
       ],
-      "fwci": 0.8425,
+      "fwci": 1.1632,
       "is_oa": true,
       "is_top_10_percent": false,
       "is_top_1_percent": false,
       "keywords": [
         "ptychography",
-        "real-time imaging",
-        "electron diffraction"
+        "direct electron detectors",
+        "4D-STEM",
+        "phase contrast imaging",
+        "hardware accelerators",
+        "scanning transmission electron microscopy"
       ],
-      "metrics_updated": "2026-11-09T12:54:34Z",
+      "metrics_updated": "2026-12-07T15:25:07Z",
       "oa_status": "bronze"
     },
     "10.1017/s1431927621004773": {
-      "citation_percentile": 12.256165,
-      "cited_by_count": 0,
-      "counts_by_year": [],
-      "counts_by_year_compact": [],
+      "citation_percentile": 0.0,
+      "cited_by_count": 1,
+      "counts_by_year": [
+        {
+          "cited_by_count": 1,
+          "year": 2026
+        }
+      ],
+      "counts_by_year_compact": [
+        [
+          2019,
+          0
+        ],
+        [
+          2020,
+          0
+        ],
+        [
+          2021,
+          0
+        ],
+        [
+          2022,
+          0
+        ],
+        [
+          2023,
+          0
+        ],
+        [
+          2024,
+          0
+        ],
+        [
+          2025,
+          0
+        ],
+        [
+          2026,
+          1
+        ]
+      ],
       "fwci": 0.0,
       "is_oa": true,
       "is_top_10_percent": false,
@@ -882,11 +970,11 @@
         "natural neighbor interpolation",
         "simulation acceleration"
       ],
-      "metrics_updated": "2026-11-09T12:54:34Z",
+      "metrics_updated": "2026-12-07T15:25:07Z",
       "oa_status": "bronze"
     },
     "10.1017/s1431927621005638": {
-      "citation_percentile": 17.15127,
+      "citation_percentile": 0.0,
       "cited_by_count": 0,
       "counts_by_year": [],
       "counts_by_year_compact": [],
@@ -897,13 +985,13 @@
       "keywords": [
         "4D-STEM",
         "open source software",
-        "phase contrast tomography"
+        "electron diffraction"
       ],
-      "metrics_updated": "2026-11-09T12:54:34Z",
+      "metrics_updated": "2026-12-07T15:25:07Z",
       "oa_status": "bronze"
     },
     "10.1017/s1431927621012083": {
-      "citation_percentile": 84.284137,
+      "citation_percentile": 77.935943,
       "cited_by_count": 19,
       "counts_by_year": [
         {
@@ -911,19 +999,19 @@
           "year": 2026
         },
         {
-          "cited_by_count": 3,
+          "cited_by_count": 4,
           "year": 2025
         },
         {
-          "cited_by_count": 4,
+          "cited_by_count": 3,
           "year": 2024
         },
         {
-          "cited_by_count": 3,
+          "cited_by_count": 4,
           "year": 2023
         },
         {
-          "cited_by_count": 4,
+          "cited_by_count": 3,
           "year": 2022
         },
         {
@@ -946,26 +1034,26 @@
         ],
         [
           2022,
-          4
+          3
         ],
         [
           2023,
-          3
-        ],
-        [
-          2024,
           4
         ],
         [
-          2025,
+          2024,
           3
+        ],
+        [
+          2025,
+          4
         ],
         [
           2026,
           2
         ]
       ],
-      "fwci": 1.6851,
+      "fwci": 1.1632,
       "is_oa": true,
       "is_top_10_percent": false,
       "is_top_1_percent": false,
@@ -975,31 +1063,27 @@
         "electron scattering simulation",
         "computational efficiency"
       ],
-      "metrics_updated": "2026-11-09T12:54:34Z",
+      "metrics_updated": "2026-12-07T15:25:07Z",
       "oa_status": "hybrid"
     },
     "10.1017/s1431927622002288": {
-      "citation_percentile": 57.12520599999999,
-      "cited_by_count": 3,
+      "citation_percentile": 52.352940999999994,
+      "cited_by_count": 5,
       "counts_by_year": [
+        {
+          "cited_by_count": 1,
+          "year": 2026
+        },
         {
           "cited_by_count": 1,
           "year": 2024
         },
         {
-          "cited_by_count": 2,
+          "cited_by_count": 3,
           "year": 2023
         }
       ],
       "counts_by_year_compact": [
-        [
-          2017,
-          0
-        ],
-        [
-          2018,
-          0
-        ],
         [
           2019,
           0
@@ -1018,14 +1102,22 @@
         ],
         [
           2023,
-          2
+          3
         ],
         [
           2024,
           1
+        ],
+        [
+          2025,
+          0
+        ],
+        [
+          2026,
+          1
         ]
       ],
-      "fwci": 0.3989,
+      "fwci": 0.4281,
       "is_oa": true,
       "is_top_10_percent": false,
       "is_top_1_percent": false,
@@ -1037,11 +1129,11 @@
         "electron microscopy",
         "coherent diffraction imaging"
       ],
-      "metrics_updated": "2026-11-09T12:54:34Z",
+      "metrics_updated": "2026-12-07T15:25:07Z",
       "oa_status": "bronze"
     },
     "10.1017/s1431927622009576": {
-      "citation_percentile": 17.298188,
+      "citation_percentile": 0.0,
       "cited_by_count": 0,
       "counts_by_year": [],
       "counts_by_year_compact": [],
@@ -1055,15 +1147,15 @@
         "ptychography",
         "low-Z materials"
       ],
-      "metrics_updated": "2026-11-09T12:54:34Z",
+      "metrics_updated": "2026-12-07T15:25:07Z",
       "oa_status": "bronze"
     },
     "10.1017/s1431927622012090": {
-      "citation_percentile": 84.555189,
-      "cited_by_count": 16,
+      "citation_percentile": 82.745098,
+      "cited_by_count": 22,
       "counts_by_year": [
         {
-          "cited_by_count": 1,
+          "cited_by_count": 3,
           "year": 2026
         },
         {
@@ -1071,11 +1163,11 @@
           "year": 2025
         },
         {
-          "cited_by_count": 6,
+          "cited_by_count": 7,
           "year": 2024
         },
         {
-          "cited_by_count": 3,
+          "cited_by_count": 4,
           "year": 2023
         },
         {
@@ -1083,7 +1175,7 @@
           "year": 2022
         },
         {
-          "cited_by_count": 2,
+          "cited_by_count": 4,
           "year": 2021
         }
       ],
@@ -1098,7 +1190,7 @@
         ],
         [
           2021,
-          2
+          4
         ],
         [
           2022,
@@ -1106,11 +1198,11 @@
         ],
         [
           2023,
-          3
+          4
         ],
         [
           2024,
-          6
+          7
         ],
         [
           2025,
@@ -1118,10 +1210,10 @@
         ],
         [
           2026,
-          1
+          3
         ]
       ],
-      "fwci": 1.7287,
+      "fwci": 1.6053,
       "is_oa": true,
       "is_top_10_percent": false,
       "is_top_1_percent": false,
@@ -1133,19 +1225,19 @@
         "heterostructures",
         "depth sectioning"
       ],
-      "metrics_updated": "2026-11-09T12:54:34Z",
+      "metrics_updated": "2026-12-07T15:25:07Z",
       "oa_status": "green"
     },
     "10.1021/acsnano.1c07772": {
-      "citation_percentile": 89.04411800000001,
-      "cited_by_count": 27,
+      "citation_percentile": 85.63167299999999,
+      "cited_by_count": 31,
       "counts_by_year": [
         {
-          "cited_by_count": 5,
+          "cited_by_count": 7,
           "year": 2026
         },
         {
-          "cited_by_count": 4,
+          "cited_by_count": 5,
           "year": 2025
         },
         {
@@ -1153,11 +1245,11 @@
           "year": 2024
         },
         {
-          "cited_by_count": 4,
+          "cited_by_count": 6,
           "year": 2023
         },
         {
-          "cited_by_count": 7,
+          "cited_by_count": 6,
           "year": 2022
         }
       ],
@@ -1176,11 +1268,11 @@
         ],
         [
           2022,
-          7
+          6
         ],
         [
           2023,
-          4
+          6
         ],
         [
           2024,
@@ -1188,14 +1280,14 @@
         ],
         [
           2025,
-          4
+          5
         ],
         [
           2026,
-          5
+          7
         ]
       ],
-      "fwci": 2.1474,
+      "fwci": 1.7,
       "is_oa": true,
       "is_top_10_percent": false,
       "is_top_1_percent": false,
@@ -1204,15 +1296,15 @@
         "shape-controlled synthesis",
         "atomic electron tomography"
       ],
-      "metrics_updated": "2026-11-09T12:54:34Z",
+      "metrics_updated": "2026-12-07T15:25:07Z",
       "oa_status": "hybrid"
     },
     "10.1021/acsnano.3c04283": {
-      "citation_percentile": 76.601034,
-      "cited_by_count": 18,
+      "citation_percentile": 74.892645,
+      "cited_by_count": 19,
       "counts_by_year": [
         {
-          "cited_by_count": 7,
+          "cited_by_count": 8,
           "year": 2026
         },
         {
@@ -1259,10 +1351,10 @@
         ],
         [
           2026,
-          7
+          8
         ]
       ],
-      "fwci": 1.231,
+      "fwci": 1.213,
       "is_oa": true,
       "is_top_10_percent": false,
       "is_top_1_percent": false,
@@ -1274,15 +1366,15 @@
         "strain relaxation",
         "misfit dislocations"
       ],
-      "metrics_updated": "2026-11-09T12:54:34Z",
+      "metrics_updated": "2026-12-07T15:25:07Z",
       "oa_status": "hybrid"
     },
     "10.1021/jacs.3c05299": {
-      "citation_percentile": 90.95344300000001,
-      "cited_by_count": 37,
+      "citation_percentile": 91.741061,
+      "cited_by_count": 42,
       "counts_by_year": [
         {
-          "cited_by_count": 13,
+          "cited_by_count": 17,
           "year": 2026
         },
         {
@@ -1292,6 +1384,10 @@
         {
           "cited_by_count": 14,
           "year": 2024
+        },
+        {
+          "cited_by_count": 1,
+          "year": 2023
         }
       ],
       "counts_by_year_compact": [
@@ -1313,7 +1409,7 @@
         ],
         [
           2023,
-          0
+          1
         ],
         [
           2024,
@@ -1325,10 +1421,10 @@
         ],
         [
           2026,
-          13
+          17
         ]
       ],
-      "fwci": 2.5303,
+      "fwci": 2.6875,
       "is_oa": true,
       "is_top_10_percent": true,
       "is_top_1_percent": false,
@@ -1340,15 +1436,15 @@
         "surface curvature",
         "surface ligands"
       ],
-      "metrics_updated": "2026-11-09T12:54:34Z",
+      "metrics_updated": "2026-12-07T15:25:07Z",
       "oa_status": "green"
     },
     "10.1021/jacs.5c12614": {
-      "citation_percentile": 75.18664000000001,
-      "cited_by_count": 6,
+      "citation_percentile": 70.650401,
+      "cited_by_count": 7,
       "counts_by_year": [
         {
-          "cited_by_count": 6,
+          "cited_by_count": 7,
           "year": 2026
         }
       ],
@@ -1383,10 +1479,10 @@
         ],
         [
           2026,
-          6
+          7
         ]
       ],
-      "fwci": 1.1237,
+      "fwci": 1.0749,
       "is_oa": false,
       "is_top_10_percent": false,
       "is_top_1_percent": false,
@@ -1397,19 +1493,19 @@
         "localized surface plasmon resonance",
         "surface-enhanced Raman scattering"
       ],
-      "metrics_updated": "2026-11-09T12:54:34Z",
+      "metrics_updated": "2026-12-07T15:25:07Z",
       "oa_status": "closed"
     },
     "10.1038/s41467-022-32330-z": {
-      "citation_percentile": 96.04612900000001,
-      "cited_by_count": 43,
+      "citation_percentile": 94.95098,
+      "cited_by_count": 48,
       "counts_by_year": [
         {
-          "cited_by_count": 5,
+          "cited_by_count": 8,
           "year": 2026
         },
         {
-          "cited_by_count": 11,
+          "cited_by_count": 13,
           "year": 2025
         },
         {
@@ -1452,14 +1548,14 @@
         ],
         [
           2025,
-          11
+          13
         ],
         [
           2026,
-          5
+          8
         ]
       ],
-      "fwci": 5.0532,
+      "fwci": 4.2808,
       "is_oa": true,
       "is_top_10_percent": true,
       "is_top_1_percent": false,
@@ -1471,28 +1567,24 @@
         "layer growth mechanism",
         "precursor clusters"
       ],
-      "metrics_updated": "2026-11-09T12:54:34Z",
+      "metrics_updated": "2026-12-07T15:25:07Z",
       "oa_status": "gold"
     },
     "10.1038/s41467-023-39304-9": {
-      "citation_percentile": 96.264856,
-      "cited_by_count": 38,
+      "citation_percentile": 96.00622399999999,
+      "cited_by_count": 47,
       "counts_by_year": [
         {
-          "cited_by_count": 13,
+          "cited_by_count": 20,
           "year": 2026
         },
         {
-          "cited_by_count": 13,
+          "cited_by_count": 15,
           "year": 2025
         },
         {
-          "cited_by_count": 11,
+          "cited_by_count": 12,
           "year": 2024
-        },
-        {
-          "cited_by_count": 1,
-          "year": 2023
         }
       ],
       "counts_by_year_compact": [
@@ -1514,22 +1606,22 @@
         ],
         [
           2023,
-          1
+          0
         ],
         [
           2024,
-          11
+          12
         ],
         [
           2025,
-          13
+          15
         ],
         [
           2026,
-          13
+          20
         ]
       ],
-      "fwci": 4.0071,
+      "fwci": 3.5869,
       "is_oa": true,
       "is_top_10_percent": true,
       "is_top_1_percent": false,
@@ -1541,27 +1633,27 @@
         "core electrons",
         "valence electrons"
       ],
-      "metrics_updated": "2026-11-09T12:54:34Z",
+      "metrics_updated": "2026-12-07T15:25:07Z",
       "oa_status": "gold"
     },
     "10.1038/s41467-023-43634-z": {
-      "citation_percentile": 98.259762,
-      "cited_by_count": 59,
+      "citation_percentile": 98.08091300000001,
+      "cited_by_count": 74,
       "counts_by_year": [
         {
-          "cited_by_count": 14,
+          "cited_by_count": 21,
           "year": 2026
         },
         {
-          "cited_by_count": 26,
+          "cited_by_count": 30,
           "year": 2025
         },
         {
-          "cited_by_count": 14,
+          "cited_by_count": 15,
           "year": 2024
         },
         {
-          "cited_by_count": 4,
+          "cited_by_count": 7,
           "year": 2023
         },
         {
@@ -1588,22 +1680,22 @@
         ],
         [
           2023,
-          4
+          7
         ],
         [
           2024,
-          14
+          15
         ],
         [
           2025,
-          26
+          30
         ],
         [
           2026,
-          14
+          21
         ]
       ],
-      "fwci": 6.1161,
+      "fwci": 5.5712,
       "is_oa": true,
       "is_top_10_percent": true,
       "is_top_1_percent": false,
@@ -1613,31 +1705,31 @@
         "three-dimensional atomic structure",
         "tilt series reconstruction"
       ],
-      "metrics_updated": "2026-11-09T12:54:34Z",
+      "metrics_updated": "2026-12-07T15:25:07Z",
       "oa_status": "gold"
     },
     "10.1038/s41598-017-07488-y": {
-      "citation_percentile": 91.95088700000001,
-      "cited_by_count": 84,
+      "citation_percentile": 92.11968,
+      "cited_by_count": 103,
       "counts_by_year": [
         {
-          "cited_by_count": 4,
+          "cited_by_count": 9,
           "year": 2026
         },
         {
-          "cited_by_count": 10,
+          "cited_by_count": 14,
           "year": 2025
         },
         {
-          "cited_by_count": 11,
+          "cited_by_count": 12,
           "year": 2024
         },
         {
-          "cited_by_count": 20,
+          "cited_by_count": 24,
           "year": 2023
         },
         {
-          "cited_by_count": 10,
+          "cited_by_count": 9,
           "year": 2022
         },
         {
@@ -1645,30 +1737,34 @@
           "year": 2021
         },
         {
-          "cited_by_count": 7,
+          "cited_by_count": 8,
           "year": 2020
         },
         {
-          "cited_by_count": 9,
+          "cited_by_count": 11,
           "year": 2019
         },
         {
-          "cited_by_count": 5,
+          "cited_by_count": 6,
           "year": 2018
         },
         {
-          "cited_by_count": 1,
+          "cited_by_count": 2,
           "year": 2017
+        },
+        {
+          "cited_by_count": 1,
+          "year": 2016
         }
       ],
       "counts_by_year_compact": [
         [
           2019,
-          9
+          11
         ],
         [
           2020,
-          7
+          8
         ],
         [
           2021,
@@ -1676,26 +1772,26 @@
         ],
         [
           2022,
-          10
+          9
         ],
         [
           2023,
-          20
+          24
         ],
         [
           2024,
-          11
+          12
         ],
         [
           2025,
-          10
+          14
         ],
         [
           2026,
-          4
+          9
         ]
       ],
-      "fwci": 2.6498,
+      "fwci": 2.5401,
       "is_oa": true,
       "is_top_10_percent": true,
       "is_top_1_percent": false,
@@ -1707,16 +1803,20 @@
         "single-particle reconstruction",
         "biological macromolecules"
       ],
-      "metrics_updated": "2026-11-09T12:54:34Z",
+      "metrics_updated": "2026-12-07T15:25:07Z",
       "oa_status": "gold"
     },
     "10.1038/s41699-025-00575-z": {
-      "citation_percentile": 63.16455199999999,
-      "cited_by_count": 4,
+      "citation_percentile": 70.650401,
+      "cited_by_count": 7,
       "counts_by_year": [
         {
-          "cited_by_count": 4,
+          "cited_by_count": 6,
           "year": 2026
+        },
+        {
+          "cited_by_count": 1,
+          "year": 2025
         }
       ],
       "counts_by_year_compact": [
@@ -1746,14 +1846,14 @@
         ],
         [
           2025,
-          0
+          1
         ],
         [
           2026,
-          4
+          6
         ]
       ],
-      "fwci": 0.7491,
+      "fwci": 1.0749,
       "is_oa": true,
       "is_top_10_percent": false,
       "is_top_1_percent": false,
@@ -1765,11 +1865,11 @@
         "partial dislocations",
         "van der Waals materials"
       ],
-      "metrics_updated": "2026-11-09T12:54:34Z",
+      "metrics_updated": "2026-12-07T15:25:07Z",
       "oa_status": "gold"
     },
     "10.1051/bioconf/202412904027": {
-      "citation_percentile": 37.966468,
+      "citation_percentile": 0.0,
       "cited_by_count": 0,
       "counts_by_year": [],
       "counts_by_year_compact": [],
@@ -1785,11 +1885,11 @@
         "information transmission",
         "phase retrieval"
       ],
-      "metrics_updated": "2026-11-09T12:54:34Z",
+      "metrics_updated": "2026-12-07T15:25:07Z",
       "oa_status": "diamond"
     },
     "10.1051/bioconf/202412907006": {
-      "citation_percentile": 8.333333,
+      "citation_percentile": 0.0,
       "cited_by_count": 0,
       "counts_by_year": [],
       "counts_by_year_compact": [],
@@ -1804,23 +1904,23 @@
         "nano-crystalline thin films",
         "nanostructured materials"
       ],
-      "metrics_updated": "2026-11-09T12:54:34Z",
+      "metrics_updated": "2026-12-07T15:25:07Z",
       "oa_status": "diamond"
     },
     "10.1063/1.4904943": {
-      "citation_percentile": 98.636845,
-      "cited_by_count": 142,
+      "citation_percentile": 97.836871,
+      "cited_by_count": 150,
       "counts_by_year": [
         {
-          "cited_by_count": 8,
+          "cited_by_count": 10,
           "year": 2026
         },
         {
-          "cited_by_count": 8,
+          "cited_by_count": 10,
           "year": 2025
         },
         {
-          "cited_by_count": 10,
+          "cited_by_count": 12,
           "year": 2024
         },
         {
@@ -1828,11 +1928,11 @@
           "year": 2023
         },
         {
-          "cited_by_count": 10,
+          "cited_by_count": 11,
           "year": 2022
         },
         {
-          "cited_by_count": 7,
+          "cited_by_count": 10,
           "year": 2021
         },
         {
@@ -1840,11 +1940,11 @@
           "year": 2020
         },
         {
-          "cited_by_count": 26,
+          "cited_by_count": 27,
           "year": 2019
         },
         {
-          "cited_by_count": 18,
+          "cited_by_count": 16,
           "year": 2018
         },
         {
@@ -1858,16 +1958,12 @@
         {
           "cited_by_count": 4,
           "year": 2015
-        },
-        {
-          "cited_by_count": 1,
-          "year": 2014
         }
       ],
       "counts_by_year_compact": [
         [
           2019,
-          26
+          27
         ],
         [
           2020,
@@ -1875,11 +1971,11 @@
         ],
         [
           2021,
-          7
+          10
         ],
         [
           2022,
-          10
+          11
         ],
         [
           2023,
@@ -1887,18 +1983,18 @@
         ],
         [
           2024,
-          10
+          12
         ],
         [
           2025,
-          8
+          10
         ],
         [
           2026,
-          8
+          10
         ]
       ],
-      "fwci": 9.2203,
+      "fwci": 6.8401,
       "is_oa": true,
       "is_top_10_percent": true,
       "is_top_1_percent": false,
@@ -1907,11 +2003,11 @@
         "scan time reduction",
         "nanometer resolution imaging"
       ],
-      "metrics_updated": "2026-11-09T12:54:34Z",
+      "metrics_updated": "2026-12-07T15:25:07Z",
       "oa_status": "green"
     },
     "10.1063/5.0169788": {
-      "citation_percentile": 82.088285,
+      "citation_percentile": 73.80705400000001,
       "cited_by_count": 11,
       "counts_by_year": [
         {
@@ -1965,7 +2061,7 @@
           2
         ]
       ],
-      "fwci": 1.1599,
+      "fwci": 0.8395,
       "is_oa": true,
       "is_top_10_percent": false,
       "is_top_1_percent": false,
@@ -1977,19 +2073,19 @@
         "permalloy",
         "off-axis electron holography"
       ],
-      "metrics_updated": "2026-11-09T12:54:34Z",
+      "metrics_updated": "2026-12-07T15:25:07Z",
       "oa_status": "hybrid"
     },
     "10.1088/1402-4896/ad9a1a": {
-      "citation_percentile": 89.03930100000001,
-      "cited_by_count": 13,
+      "citation_percentile": 88.493827,
+      "cited_by_count": 17,
       "counts_by_year": [
         {
-          "cited_by_count": 3,
+          "cited_by_count": 6,
           "year": 2026
         },
         {
-          "cited_by_count": 8,
+          "cited_by_count": 9,
           "year": 2025
         },
         {
@@ -2024,40 +2120,41 @@
         ],
         [
           2025,
-          8
+          9
         ],
         [
           2026,
-          3
+          6
         ]
       ],
-      "fwci": 2.1207,
+      "fwci": 2.1656,
       "is_oa": true,
       "is_top_10_percent": false,
       "is_top_1_percent": false,
       "keywords": [
         "phase contrast imaging",
         "4D-STEM",
+        "end-to-end reconstruction",
         "core-shell nanoparticles",
         "sub-angstrom resolution"
       ],
-      "metrics_updated": "2026-11-09T12:54:34Z",
+      "metrics_updated": "2026-12-07T15:25:07Z",
       "oa_status": "hybrid"
     },
     "10.1088/2515-7639/acf524": {
-      "citation_percentile": 84.762309,
-      "cited_by_count": 13,
+      "citation_percentile": 82.365145,
+      "cited_by_count": 16,
       "counts_by_year": [
         {
-          "cited_by_count": 3,
+          "cited_by_count": 4,
           "year": 2026
         },
         {
-          "cited_by_count": 4,
+          "cited_by_count": 5,
           "year": 2025
         },
         {
-          "cited_by_count": 6,
+          "cited_by_count": 7,
           "year": 2024
         }
       ],
@@ -2084,18 +2181,18 @@
         ],
         [
           2024,
-          6
+          7
         ],
         [
           2025,
-          4
+          5
         ],
         [
           2026,
-          3
+          4
         ]
       ],
-      "fwci": 1.3708,
+      "fwci": 1.2211,
       "is_oa": true,
       "is_top_10_percent": false,
       "is_top_1_percent": false,
@@ -2107,19 +2204,19 @@
         "\u03c0-\u03c0 stacking",
         "beam-sensitive materials"
       ],
-      "metrics_updated": "2026-11-09T12:54:34Z",
+      "metrics_updated": "2026-12-07T15:25:07Z",
       "oa_status": "gold"
     },
     "10.1088/2515-7639/ad9ad2": {
-      "citation_percentile": 83.056769,
-      "cited_by_count": 9,
+      "citation_percentile": 87.506173,
+      "cited_by_count": 16,
       "counts_by_year": [
         {
-          "cited_by_count": 3,
+          "cited_by_count": 8,
           "year": 2026
         },
         {
-          "cited_by_count": 6,
+          "cited_by_count": 8,
           "year": 2025
         }
       ],
@@ -2150,14 +2247,14 @@
         ],
         [
           2025,
-          6
+          8
         ],
         [
           2026,
-          3
+          8
         ]
       ],
-      "fwci": 1.4682,
+      "fwci": 2.0382,
       "is_oa": true,
       "is_top_10_percent": false,
       "is_top_1_percent": false,
@@ -2169,11 +2266,11 @@
         "4D-STEM",
         "atomic resolution imaging"
       ],
-      "metrics_updated": "2026-11-09T12:54:34Z",
+      "metrics_updated": "2026-12-07T15:25:07Z",
       "oa_status": "gold"
     },
     "10.1088/2515-7639/aebdd0": {
-      "citation_percentile": 31.540204,
+      "citation_percentile": 0.0,
       "cited_by_count": 0,
       "counts_by_year": [],
       "counts_by_year_compact": [],
@@ -2184,13 +2281,16 @@
       "keywords": [
         "natural neighbor interpolation",
         "memory-efficient simulation",
-        "GPU memory reduction"
+        "GPU memory reduction",
+        "elemental mapping",
+        "FePt nanoparticles",
+        "oxide interfaces"
       ],
-      "metrics_updated": "2026-11-09T12:54:34Z",
+      "metrics_updated": "2026-12-07T15:25:07Z",
       "oa_status": "gold"
     },
     "10.1093/mam/ozae044.149": {
-      "citation_percentile": 15.641476,
+      "citation_percentile": 0.0,
       "cited_by_count": 0,
       "counts_by_year": [],
       "counts_by_year_compact": [],
@@ -2206,11 +2306,11 @@
         "defocus correction",
         "image reconstruction"
       ],
-      "metrics_updated": "2026-11-09T12:54:34Z",
+      "metrics_updated": "2026-12-07T15:25:07Z",
       "oa_status": "closed"
     },
     "10.1093/mam/ozae044.883": {
-      "citation_percentile": 11.643234,
+      "citation_percentile": 0.0,
       "cited_by_count": 0,
       "counts_by_year": [],
       "counts_by_year_compact": [],
@@ -2226,23 +2326,23 @@
         "biological nanostructures",
         "inorganic nanostructures"
       ],
-      "metrics_updated": "2026-11-09T12:54:34Z",
+      "metrics_updated": "2026-12-07T15:25:07Z",
       "oa_status": "closed"
     },
     "10.1093/mam/ozae086": {
-      "citation_percentile": 98.16593900000001,
-      "cited_by_count": 44,
+      "citation_percentile": 98.074074,
+      "cited_by_count": 53,
       "counts_by_year": [
         {
-          "cited_by_count": 18,
+          "cited_by_count": 22,
           "year": 2026
         },
         {
-          "cited_by_count": 22,
+          "cited_by_count": 23,
           "year": 2025
         },
         {
-          "cited_by_count": 3,
+          "cited_by_count": 7,
           "year": 2024
         },
         {
@@ -2273,18 +2373,18 @@
         ],
         [
           2024,
-          3
+          7
         ],
         [
           2025,
-          22
+          23
         ],
         [
           2026,
-          18
+          22
         ]
       ],
-      "fwci": 7.0146,
+      "fwci": 6.6242,
       "is_oa": true,
       "is_top_10_percent": true,
       "is_top_1_percent": false,
@@ -2296,11 +2396,11 @@
         "back-illuminated detectors",
         "single-electron detection"
       ],
-      "metrics_updated": "2026-11-09T12:54:34Z",
+      "metrics_updated": "2026-12-07T15:25:07Z",
       "oa_status": "hybrid"
     },
     "10.1093/mam/ozaf048.041": {
-      "citation_percentile": 18.350515,
+      "citation_percentile": 0.0,
       "cited_by_count": 0,
       "counts_by_year": [],
       "counts_by_year_compact": [],
@@ -2316,11 +2416,11 @@
         "missing wedge",
         "tellurium nanoparticles"
       ],
-      "metrics_updated": "2026-11-09T12:54:34Z",
+      "metrics_updated": "2026-12-07T15:25:07Z",
       "oa_status": "bronze"
     },
     "10.1093/mam/ozaf048.044": {
-      "citation_percentile": 20.777341,
+      "citation_percentile": 0.0,
       "cited_by_count": 0,
       "counts_by_year": [],
       "counts_by_year_compact": [],
@@ -2336,11 +2436,30 @@
         "amplitude modulator",
         "phase plate"
       ],
-      "metrics_updated": "2026-11-09T12:54:34Z",
+      "metrics_updated": "2026-12-07T15:25:07Z",
+      "oa_status": "closed"
+    },
+    "10.1093/mam/ozaf048.070": {
+      "citation_percentile": 0.0,
+      "cited_by_count": 0,
+      "counts_by_year": [],
+      "counts_by_year_compact": [],
+      "fwci": 0.0,
+      "is_oa": false,
+      "is_top_10_percent": false,
+      "is_top_1_percent": false,
+      "keywords": [
+        "4D-STEM",
+        "ptychography",
+        "3D reconstruction",
+        "high-resolution tomography",
+        "electron diffraction"
+      ],
+      "metrics_updated": "2026-12-07T15:25:07Z",
       "oa_status": "closed"
     },
     "10.1093/micmic/ozad067.348": {
-      "citation_percentile": 10.186757,
+      "citation_percentile": 0.0,
       "cited_by_count": 0,
       "counts_by_year": [],
       "counts_by_year_compact": [],
@@ -2356,24 +2475,28 @@
         "nanoparticle growth",
         "wet chemical synthesis"
       ],
-      "metrics_updated": "2026-11-09T12:54:34Z",
+      "metrics_updated": "2026-12-07T15:25:07Z",
       "oa_status": "bronze"
     },
     "10.1093/micmic/ozad068": {
-      "citation_percentile": 87.903226,
-      "cited_by_count": 16,
+      "citation_percentile": 87.96680500000001,
+      "cited_by_count": 22,
       "counts_by_year": [
         {
-          "cited_by_count": 6,
+          "cited_by_count": 9,
           "year": 2026
         },
         {
-          "cited_by_count": 5,
+          "cited_by_count": 6,
           "year": 2025
         },
         {
-          "cited_by_count": 5,
+          "cited_by_count": 6,
           "year": 2024
+        },
+        {
+          "cited_by_count": 1,
+          "year": 2023
         }
       ],
       "counts_by_year_compact": [
@@ -2395,22 +2518,22 @@
         ],
         [
           2023,
-          0
+          1
         ],
         [
           2024,
-          5
+          6
         ],
         [
           2025,
-          5
+          6
         ],
         [
           2026,
-          6
+          9
         ]
       ],
-      "fwci": 1.6872,
+      "fwci": 1.679,
       "is_oa": true,
       "is_top_10_percent": false,
       "is_top_1_percent": false,
@@ -2422,12 +2545,12 @@
         "doped silicon",
         "weakly scattering objects"
       ],
-      "metrics_updated": "2026-11-09T12:54:34Z",
+      "metrics_updated": "2026-12-07T15:25:07Z",
       "oa_status": "hybrid"
     },
     "10.1103/physreva.89.013403": {
-      "citation_percentile": 90.416206,
-      "cited_by_count": 50,
+      "citation_percentile": 89.150542,
+      "cited_by_count": 52,
       "counts_by_year": [
         {
           "cited_by_count": 3,
@@ -2466,7 +2589,7 @@
           "year": 2018
         },
         {
-          "cited_by_count": 8,
+          "cited_by_count": 9,
           "year": 2017
         },
         {
@@ -2474,7 +2597,7 @@
           "year": 2016
         },
         {
-          "cited_by_count": 3,
+          "cited_by_count": 4,
           "year": 2015
         },
         {
@@ -2516,9 +2639,9 @@
           3
         ]
       ],
-      "fwci": 2.6114,
+      "fwci": 2.4054,
       "is_oa": true,
-      "is_top_10_percent": true,
+      "is_top_10_percent": false,
       "is_top_1_percent": false,
       "keywords": [
         "photo-double ionization",
@@ -2528,15 +2651,15 @@
         "conical intersections",
         "propensity rules"
       ],
-      "metrics_updated": "2026-11-09T12:54:34Z",
+      "metrics_updated": "2026-12-07T15:25:07Z",
       "oa_status": "bronze"
     },
     "10.1103/physrevresearch.3.023159": {
-      "citation_percentile": 91.902834,
-      "cited_by_count": 28,
+      "citation_percentile": 90.08007099999999,
+      "cited_by_count": 30,
       "counts_by_year": [
         {
-          "cited_by_count": 3,
+          "cited_by_count": 4,
           "year": 2026
         },
         {
@@ -2548,7 +2671,7 @@
           "year": 2024
         },
         {
-          "cited_by_count": 4,
+          "cited_by_count": 7,
           "year": 2023
         },
         {
@@ -2556,12 +2679,8 @@
           "year": 2022
         },
         {
-          "cited_by_count": 8,
+          "cited_by_count": 7,
           "year": 2021
-        },
-        {
-          "cited_by_count": 1,
-          "year": 2020
         }
       ],
       "counts_by_year_compact": [
@@ -2571,11 +2690,11 @@
         ],
         [
           2020,
-          1
+          0
         ],
         [
           2021,
-          8
+          7
         ],
         [
           2022,
@@ -2583,7 +2702,7 @@
         ],
         [
           2023,
-          4
+          7
         ],
         [
           2024,
@@ -2595,10 +2714,10 @@
         ],
         [
           2026,
-          3
+          4
         ]
       ],
-      "fwci": 2.7683,
+      "fwci": 2.2368,
       "is_oa": true,
       "is_top_10_percent": true,
       "is_top_1_percent": false,
@@ -2609,15 +2728,15 @@
         "multi-walled carbon nanotubes",
         "3D imaging"
       ],
-      "metrics_updated": "2026-11-09T12:54:34Z",
+      "metrics_updated": "2026-12-07T15:25:07Z",
       "oa_status": "gold"
     },
     "10.1107/s2053273323085297": {
-      "citation_percentile": 24.91511,
+      "citation_percentile": null,
       "cited_by_count": 0,
       "counts_by_year": [],
       "counts_by_year_compact": [],
-      "fwci": 0.0,
+      "fwci": null,
       "is_oa": true,
       "is_top_10_percent": false,
       "is_top_1_percent": false,
@@ -2625,15 +2744,15 @@
         "virtual imaging",
         "electron diffraction"
       ],
-      "metrics_updated": "2026-11-09T12:54:34Z",
+      "metrics_updated": "2026-12-07T15:25:07Z",
       "oa_status": "bronze"
     },
     "10.1107/s2053273323093609": {
-      "citation_percentile": 29.499151,
+      "citation_percentile": null,
       "cited_by_count": 0,
       "counts_by_year": [],
       "counts_by_year_compact": [],
-      "fwci": 0.0,
+      "fwci": null,
       "is_oa": true,
       "is_top_10_percent": false,
       "is_top_1_percent": false,
@@ -2645,15 +2764,15 @@
         "electron diffraction",
         "aberration-corrected electron microscopy"
       ],
-      "metrics_updated": "2026-11-09T12:54:34Z",
+      "metrics_updated": "2026-12-07T15:25:07Z",
       "oa_status": "bronze"
     },
     "10.1109/msp.2021.3120981": {
-      "citation_percentile": 90.467427,
-      "cited_by_count": 29,
+      "citation_percentile": 89.101423,
+      "cited_by_count": 35,
       "counts_by_year": [
         {
-          "cited_by_count": 5,
+          "cited_by_count": 8,
           "year": 2026
         },
         {
@@ -2665,11 +2784,11 @@
           "year": 2024
         },
         {
-          "cited_by_count": 11,
+          "cited_by_count": 13,
           "year": 2023
         },
         {
-          "cited_by_count": 5,
+          "cited_by_count": 6,
           "year": 2022
         }
       ],
@@ -2688,11 +2807,11 @@
         ],
         [
           2022,
-          5
+          6
         ],
         [
           2023,
-          11
+          13
         ],
         [
           2024,
@@ -2704,12 +2823,12 @@
         ],
         [
           2026,
-          5
+          8
         ]
       ],
-      "fwci": 2.4072,
+      "fwci": 2.0579,
       "is_oa": true,
-      "is_top_10_percent": true,
+      "is_top_10_percent": false,
       "is_top_1_percent": false,
       "keywords": [
         "4D-STEM",
@@ -2719,11 +2838,68 @@
         "windowing",
         "diffraction patterns"
       ],
-      "metrics_updated": "2026-11-09T12:54:34Z",
+      "metrics_updated": "2026-12-07T15:25:07Z",
       "oa_status": "green"
     },
-    "10.22443/rms.emc2020.657": {
-      "citation_percentile": 3.6898060000000004,
+    "10.22443/rms.mmc2021.85": {
+      "citation_percentile": 64.445755,
+      "cited_by_count": 1,
+      "counts_by_year": [
+        {
+          "cited_by_count": 1,
+          "year": 2023
+        }
+      ],
+      "counts_by_year_compact": [
+        [
+          2016,
+          0
+        ],
+        [
+          2017,
+          0
+        ],
+        [
+          2018,
+          0
+        ],
+        [
+          2019,
+          0
+        ],
+        [
+          2020,
+          0
+        ],
+        [
+          2021,
+          0
+        ],
+        [
+          2022,
+          0
+        ],
+        [
+          2023,
+          1
+        ]
+      ],
+      "fwci": 1.015,
+      "is_oa": false,
+      "is_top_10_percent": false,
+      "is_top_1_percent": false,
+      "keywords": [
+        "ptychography",
+        "depth resolution",
+        "phase retrieval",
+        "coherent diffraction imaging",
+        "3D imaging"
+      ],
+      "metrics_updated": "2026-12-07T15:25:07Z",
+      "oa_status": "closed"
+    },
+    "10.29363/nanoge.matsusspring.2026.111": {
+      "citation_percentile": 0.0,
       "cited_by_count": 0,
       "counts_by_year": [],
       "counts_by_year_compact": [],
@@ -2732,13 +2908,14 @@
       "is_top_10_percent": false,
       "is_top_1_percent": false,
       "keywords": [
-        "ptychography",
-        "depth resolution",
-        "phase retrieval",
-        "3D imaging",
-        "coherent diffraction imaging"
+        "electron ptychography",
+        "3D electron microscopy",
+        "nanomaterials",
+        "double-walled carbon nanotubes",
+        "polytypes",
+        "missing wedge"
       ],
-      "metrics_updated": "2026-11-09T12:54:34Z",
+      "metrics_updated": "2026-12-07T15:25:07Z",
       "oa_status": "closed"
     },
     "10.48550/arxiv.2102.05604": {
@@ -2794,7 +2971,7 @@
         "photoemission spectroscopy",
         "material characterization"
       ],
-      "metrics_updated": "2026-11-09T12:54:34Z",
+      "metrics_updated": "2026-12-07T15:25:07Z",
       "oa_status": "green"
     },
     "10.48550/arxiv.2308.10870": {
@@ -2807,15 +2984,15 @@
       "is_top_10_percent": false,
       "is_top_1_percent": false,
       "keywords": [],
-      "metrics_updated": "2026-11-09T12:54:34Z",
+      "metrics_updated": "2026-12-07T15:25:07Z",
       "oa_status": "green"
     },
     "10.48550/arxiv.2311.02580": {
       "citation_percentile": null,
-      "cited_by_count": 1,
+      "cited_by_count": 2,
       "counts_by_year": [
         {
-          "cited_by_count": 1,
+          "cited_by_count": 2,
           "year": 2025
         }
       ],
@@ -2850,7 +3027,7 @@
         ],
         [
           2025,
-          1
+          2
         ]
       ],
       "fwci": null,
@@ -2865,7 +3042,7 @@
         "tilt series reconstruction",
         "single-atom resolution"
       ],
-      "metrics_updated": "2026-11-09T12:54:34Z",
+      "metrics_updated": "2026-12-07T15:25:07Z",
       "oa_status": "green"
     },
     "10.48550/arxiv.2608.05749": {
@@ -2878,19 +3055,94 @@
       "is_top_10_percent": false,
       "is_top_1_percent": false,
       "keywords": [
-        "spiral phase plate",
-        "beam purity",
-        "coherent electron beams",
-        "partial coherence"
+        "partial coherence",
+        "dose efficiency",
+        "phase imaging",
+        "4D-STEM"
       ],
-      "metrics_updated": "2026-11-09T12:54:34Z",
+      "metrics_updated": "2026-12-07T15:25:07Z",
       "oa_status": "green"
     },
-    "10.64898/2026.10.31.763295": {
+    "10.48550/arxiv.2611.22341": {
       "citation_percentile": null,
       "cited_by_count": 0,
       "counts_by_year": [],
       "counts_by_year_compact": [],
+      "fwci": null,
+      "is_oa": true,
+      "is_top_10_percent": false,
+      "is_top_1_percent": false,
+      "keywords": [
+        "Zernike phase contrast",
+        "weak phase objects",
+        "APEX",
+        "myoglobin",
+        "ptychography",
+        "4D-STEM"
+      ],
+      "metrics_updated": "2026-12-07T15:25:07Z",
+      "oa_status": "green"
+    },
+    "10.48550/arxiv.2612.06060": {
+      "citation_percentile": null,
+      "cited_by_count": 0,
+      "counts_by_year": [],
+      "counts_by_year_compact": [],
+      "fwci": null,
+      "is_oa": true,
+      "is_top_10_percent": false,
+      "is_top_1_percent": false,
+      "keywords": [
+        "crystal orientation mapping",
+        "4D-STEM",
+        "tungsten disulfide"
+      ],
+      "metrics_updated": "2026-12-07T15:25:07Z",
+      "oa_status": "green"
+    },
+    "10.64898/2026.10.31.763295": {
+      "citation_percentile": null,
+      "cited_by_count": 1,
+      "counts_by_year": [
+        {
+          "cited_by_count": 1,
+          "year": 2026
+        }
+      ],
+      "counts_by_year_compact": [
+        [
+          2019,
+          0
+        ],
+        [
+          2020,
+          0
+        ],
+        [
+          2021,
+          0
+        ],
+        [
+          2022,
+          0
+        ],
+        [
+          2023,
+          0
+        ],
+        [
+          2024,
+          0
+        ],
+        [
+          2025,
+          0
+        ],
+        [
+          2026,
+          1
+        ]
+      ],
       "fwci": null,
       "is_oa": true,
       "is_top_10_percent": false,
@@ -2903,7 +3155,7 @@
         "hemoglobin",
         "apoferritin"
       ],
-      "metrics_updated": "2026-11-09T12:54:34Z",
+      "metrics_updated": "2026-12-07T15:25:07Z",
       "oa_status": "green"
     }
   },
