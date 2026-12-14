@@ -22,17 +22,26 @@ categories:
   - "3d imaging"
   # --- end keyword categories ---
 # --- citation metrics (auto-managed; do not edit) ---
-cited_by_count: 0
+cited_by_count: 1
 fwci: 0.00
-citation_percentile: 9.3
+citation_percentile: 0.0
 is_oa: true
 oa_status: bronze
+counts_by_year:
+  - [2018, 0]
+  - [2019, 0]
+  - [2020, 0]
+  - [2021, 0]
+  - [2022, 0]
+  - [2023, 0]
+  - [2024, 0]
+  - [2025, 1]
 keywords:
   - "atomic electron tomography"
   - "HAADF-STEM"
   - "high-resolution TEM"
   - "3D imaging"
-metrics_updated: "2026-11-09T12:54:34Z"
+metrics_updated: "2026-12-14T20:56:11Z"
 # --- end citation metrics ---
 ---
 ## Citation (APA 7)
