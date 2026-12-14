@@ -22,28 +22,28 @@ categories:
   - "open source software"
   # --- end keyword categories ---
 # --- citation metrics (auto-managed; do not edit) ---
-cited_by_count: 406
-fwci: 25.40
-citation_percentile: 99.7
+cited_by_count: 495
+fwci: 21.34
+citation_percentile: 99.6
 is_top_1_percent: true
 is_top_10_percent: true
 is_oa: true
 oa_status: hybrid
 counts_by_year:
   - [2019, 0]
-  - [2020, 7]
-  - [2021, 29]
-  - [2022, 38]
-  - [2023, 60]
-  - [2024, 84]
-  - [2025, 91]
-  - [2026, 97]
+  - [2020, 5]
+  - [2021, 32]
+  - [2022, 39]
+  - [2023, 74]
+  - [2024, 94]
+  - [2025, 106]
+  - [2026, 143]
 keywords:
   - "4D-STEM"
   - "electron diffraction"
   - "HDF5"
   - "open source software"
-metrics_updated: "2026-11-09T12:54:34Z"
+metrics_updated: "2026-12-14T20:56:11Z"
 # --- end citation metrics ---
 ---
 ## Citation (APA 7)

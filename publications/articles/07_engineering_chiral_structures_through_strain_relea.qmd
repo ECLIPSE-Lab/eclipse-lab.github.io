@@ -15,14 +15,14 @@ categories:
   - nanoparticles
   - machine learning
   # --- begin keyword categories (auto-managed) ---
-  - "chiral nanostructures"
+  - "chiral structures"
   - "strain release"
   - "electron tomography"
   # --- end keyword categories ---
 # --- citation metrics (auto-managed; do not edit) ---
 cited_by_count: 1
-fwci: 0.13
-citation_percentile: 45.7
+fwci: 0.10
+citation_percentile: 30.8
 is_oa: true
 oa_status: bronze
 counts_by_year:
@@ -35,10 +35,10 @@ counts_by_year:
   - [2019, 0]
   - [2020, 1]
 keywords:
-  - "chiral nanostructures"
+  - "chiral structures"
   - "strain release"
   - "electron tomography"
-metrics_updated: "2026-11-09T12:54:34Z"
+metrics_updated: "2026-12-14T20:56:11Z"
 # --- end citation metrics ---
 ---
 ## Citation (APA 7)
