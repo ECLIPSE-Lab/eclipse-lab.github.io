@@ -20,9 +20,9 @@ categories:
   - "electron diffraction"
   # --- end keyword categories ---
 # --- citation metrics (auto-managed; do not edit) ---
-cited_by_count: 14
-fwci: 0.88
-citation_percentile: 75.1
+cited_by_count: 17
+fwci: 0.69
+citation_percentile: 67.4
 is_oa: true
 oa_status: bronze
 counts_by_year:
@@ -30,16 +30,16 @@ counts_by_year:
   - [2020, 2]
   - [2021, 2]
   - [2022, 3]
-  - [2023, 1]
+  - [2023, 3]
   - [2024, 3]
-  - [2025, 1]
+  - [2025, 2]
   - [2026, 2]
 keywords:
   - "phase retrieval"
   - "4D-STEM"
   - "phase contrast imaging"
   - "electron diffraction"
-metrics_updated: "2026-11-09T12:54:34Z"
+metrics_updated: "2026-12-21T11:51:56Z"
 # --- end citation metrics ---
 ---
 ## Citation (APA 7)
