@@ -1,0 +1,50 @@
+---
+title: "Streaming Parallax Imaging and Direct Ptychography for Tuning Defocused, Large-Step 4D-STEM Scans"
+type: "article"
+author: "B. Küçükoğlu, S. You, S. Seifer, D. Leshchev, S. Lee, C. Ophus, M. Elbaum, P. Pelz, G. Varnavides"
+year: "2026"
+publication: "arXiv"
+preprint: ""
+doi: "10.48550/arxiv.2612.22062"
+materials: ""
+code_url: ""
+project_page_url: ""
+toc: false
+categories:
+  - ptychography
+  - electron microscopy
+  - imaging
+  # --- begin keyword categories (auto-managed) ---
+  - "4d-stem"
+  - "depth of field"
+  - "astigmatism correction"
+  - "rotation correction"
+  - "upsampling"
+  - "navigation maps"
+  # --- end keyword categories ---
+# --- citation metrics (auto-managed; do not edit) ---
+cited_by_count: 0
+is_oa: true
+oa_status: green
+keywords:
+  - "4D-STEM"
+  - "depth of field"
+  - "astigmatism correction"
+  - "rotation correction"
+  - "upsampling"
+  - "navigation maps"
+metrics_updated: "2026-12-21T11:51:56Z"
+# --- end citation metrics ---
+---
+## Citation (APA 7)
+
+> Streaming Parallax Imaging and Direct Ptychography for Tuning Defocused, Large-Step 4D-STEM Scans
+B. Küçükoğlu, S. You, S. Seifer, D. Leshchev, S. Lee, C. Ophus, M. Elbaum, P. Pelz, G. Varnavides
+arXiv
+
+
+## Abstract
+
+[Abstract will be added manually]
+
+
